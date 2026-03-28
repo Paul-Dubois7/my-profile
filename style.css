@@ -1,0 +1,379 @@
+
+body {
+  background-color: #FFF9F0;
+  color: rgb(30, 30, 30 / 1.0);
+  font-family: H"Lora", serif;
+  font-weight: lighter;
+}
+
+h1 {
+      color: #1A2B48;
+    font-family: Helvetica;
+    font-weight: 900;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+  }
+
+
+  body{ 
+    background: rgb(230, 230, 230 / 1.0);
+    color: rgb(50, 50, 50 / 1.0);
+    font-family: "Lora", serif;
+    font-size: 17px;
+      }
+h1,h2,h3 {
+  font-family: "Roboto", sans-serif;
+}
+
+h1 {
+  color: #132A13;
+  font-size: 32px;
+  font-weight: 900;
+        }
+h2 {
+    color: #606C38;
+    font-size: 20px;
+    font-weight: lighter;
+    font-weight: 500;
+}
+
+a {
+  font-family: "Roboto", sans-serif;
+  color: #6B72E1;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+}
+  a:hover {
+  color: black;
+}
+
+ .profile-img {
+  width: 150px; /* Teste avec 150px, si c'est encore trop gros, baisse à 100px */
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+  padding: 60px;
+ box-shadow: 0px 10px 30px;
+ text-align: center;
+}
+
+div {
+border: 1px solid #f0f0f0;    /* Un trait très fin et gris clair */
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+#intro-block {
+  background: linear-gradient(145deg, #ffffff, #f5f7ff); /* Un léger dégradé bleu très pâle */
+  padding: 40px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  border: 1px solid rgba(107, 114, 225, 0.1); /* Bordure bleutée presque invisible */
+  transition: transform 0.3s ease; /* Petit effet quand on passe la souris */
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Effet interactif : le bloc se soulève un peu quand on passe la souris */
+#intro-block:hover {
+  transform: translateY(-5px);
+}
+
+/* Style pour ton prénom dans cette div */
+#intro-block h1 {
+  color: #2D323E;
+  font-size: 32px;
+  margin-bottom: 20px;
+  letter-spacing: -1px; /* Rapproche un peu les lettres pour un look moderne */
+}
+
+/* Style pour ta photo dans cette div */
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover; /* Pour ne pas déformer la photo */
+  border: 4px solid white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+#triathlon-card {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  background: white;
+  padding: 35px;
+  margin-bottom: 30px;
+  
+  /* L'ARRONDI ESTHÉTIQUE */
+  border-radius: 20px; 
+  
+  /* L'ENCADREMENT DISCRET */
+  border: 1px solid #e0e0e0;
+  
+  /* L'OMBRE DOUCE */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  
+  /* PETITE TOUCHE DE COULEUR À GAUCHE */
+  border-left: 8px solid #ff4b2b; /* Un orange/rouge dynamique pour le sport */
+  
+  transition: all 0.4s ease;
+  text-align: center;
+}
+
+/* Effet au survol spécifique pour le Triathlon */
+#triathlon-card:hover {
+  box-shadow: 0 10px 30px rgba(255, 75, 43, 0.15); /* Ombre colorée très légère */
+  transform: translateY(-3px);
+}
+
+/* Style du titre à l'intérieur de cet ID */
+#triathlon-card h2 {
+  color: #ff4b2b;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 20px;
+}
+
+#ski-card {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  background: white;
+  padding: 35px;
+  margin-bottom: 30px;
+  
+  /* LES BORDURES ARRONDIES (ESSENTIEL POUR LE STYLE) */
+  border-radius: 20px; 
+  
+  /* L'ENCADREMENT ÉPURÉ */
+  border: 1px solid #eef2f3;
+  
+  /* L'OMBRE "SOFT" */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  
+  /* LA BARRE DE COULEUR "MONTAGNE" À GAUCHE */
+  border-left: 8px solid #00d2ff; /* Un beau bleu ciel */
+  
+  transition: all 0.4s ease;
+  text-align: center;
+}
+
+/* Effet au survol pour le Ski */
+#ski-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 210, 255, 0.15);
+  transform: translateY(-3px);
+}
+
+/* Style du titre Ski */
+#ski-card h2 {
+  color: #00d2ff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#farming-card {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  background: white;
+  padding: 35px;
+  margin-bottom: 30px;
+  
+  /* L'ARRONDI ESTHÉTIQUE (Cohérent avec Ski et Triathlon) */
+  border-radius: 20px; 
+  
+  /* L'ENCADREMENT ÉPURÉ */
+  border: 1px solid #eaf2e9;
+  
+  /* L'OMBRE DOUCE */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  
+  /* LA BARRE DE COULEUR "NATURE" À GAUCHE */
+  border-left: 8px solid #27ae60; /* Un beau vert émeraude */
+  
+  transition: all 0.4s ease;
+  text-align: center;
+}
+
+/* Effet au survol pour le Farming */
+#farming-card:hover {
+  box-shadow: 0 10px 30px rgba(39, 174, 96, 0.15);
+  transform: translateY(-3px);
+}
+
+/* Style du titre Farming */
+#farming-card h2 {
+  color: #27ae60;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* --- LE BLOC GLOBAL "FOLLOW ME" --- */
+#follow-card {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  background: white;
+  padding: 40px;
+  margin-top: 40px; /* Plus d'espace avec le bloc précédent */
+  
+  /* L'ARRONDI MODERNE (Cohérent avec tes autres cartes) */
+  border-radius: 20px; 
+  
+  /* L'ENCADREMENT DISCRET */
+  border: 1px solid #f0f0f0;
+  
+  /* L'OMBRE DOUCE */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  
+  /* Centrer tout le contenu */
+  text-align: center;
+}
+
+/* Style du titre "Follow Me" */
+#follow-card h2 {
+  color: #2D323E;
+  font-size: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px; /* Espacement moderne pour le titre */
+  margin-bottom: 30px;
+}
+
+/* --- LA LISTE RÉSEAUX SOCIAUX --- */
+.list-inline {
+  list-style: none; /* Enlève les puces noires */
+  padding: 0;
+  margin: 0;
+  display: flex; /* Le secret pour aligner horizontalement */
+  justify-content: center; /* Centre les icônes au milieu */
+  gap: 25px; /* Espace constant entre chaque icône */
+}
+
+/* Style de chaque élément de la liste */
+.list-inline li {
+  display: inline-block;
+}
+
+/* --- LE STYLE DES ICÔNES --- */
+.list-inline a {
+  font-size: 35px; /* Taille des icônes */
+  color: #BBC2D1; /* Gris clair élégant par défaut */
+  transition: all 0.3s ease; /* Transition douce pour l'effet de couleur */
+}
+
+/* --- LES EFFETS AU SURVOL (HOVER) --- */
+/* Effet commun au survol : grossissement et ombre */
+.list-inline a:hover {
+  transform: scale(1.2) translateY(-3px); /* L'icône grossit et monte un peu */
+}
+
+/* Couleurs spécifiques au survol pour chaque réseau */
+.list-inline a .fa-square-instagram:hover {
+  color: #E1306C; /* Rose Instagram */
+}
+
+.list-inline a .fa-linkedin:hover {
+  color: #0077B5; /* Bleu LinkedIn */
+}
+
+.list-inline a .fa-facebook:hover {
+  color: #1877F2; /* Bleu Facebook */
+}
+
+.profile-img {
+  border: 5px solid white; /* Un cadre blanc épais */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Une petite ombre interne */
+  margin: 20px 0;
+}
+
+/* On applique cet effet à TOUS tes blocs d'un coup */
+#intro-block, #triathlon-card, #ski-card, #farming-card, #follow-card {
+  transition: all 0.3s ease-in-out; /* Fluidité de l'animation */
+}
+
+#intro-block:hover, #triathlon-card:hover, #ski-card:hover, #farming-card:hover, #follow-card:hover {
+  transform: translateY(-5px); /* Le bloc monte de 5 pixels */
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2) !important; /* L'ombre s'accentue */
+}
+
+h1 {
+  letter-spacing: -1px; /* Look moderne et compact pour ton nom */
+  margin-bottom: 10px;
+}
+
+h2 {
+  letter-spacing: 1px;  /* Look aéré et pro pour tes passions */
+  text-transform: uppercase; /* Tout en majuscules pour structurer les sections */
+  font-size: 18px;
+}
+
+p {
+  line-height: 1.6;   /* Donne de l'air entre les lignes */
+  font-size: 17px;    /* Taille idéale pour la lecture */
+  color: #4A4A4A;     /* Un gris anthracite plus doux que le noir */
+  margin-bottom: 20px;
+}
+
+body {
+  background-color: #2D3E33; /* Vert forêt profond */
+}
+
+body {
+  background-color: #2D3E33; /* Ton vert forêt */
+  color: #E0E0E0;           /* Un gris très clair/blanc pour le texte */
+  margin: 0;
+  padding: 0;
+  font-family: 'Lora', serif;
+}
+
+/* --- 5. LE BOUTON "LE WAGON" ( STYLE PLEIN VIOLET) --- */
+.btn-blue {
+  /* 1. LES COULEURS : Fond violet plein et texte blanc */
+  background-color: #6B72E1;   /* Rempli de violet */
+  color: white !important;     /* Texte en blanc pur pour le contraste */
+  
+  /* 2. LE CADRE : Une fine ligne de la même couleur (optionnel mais propre) */
+  border: 1px solid #6B72E1;   /* "Solid" pour un trait plein */
+  
+  /* 3. LA FORME ET L'ESPACEMENT */
+  padding: 14px 30px;          /* De l'espace à l'intérieur pour le confort */
+  border-radius: 8px;          /* Un arrondi léger et discret */
+  display: inline-block;       /* Pour qu'il se comporte comme un bouton bloc */
+  
+  /* 4. LE TEXTE */
+  text-decoration: none;       /* On enlève le soulignement de lien */
+  font-weight: bold;           /* Texte en gras pour la lisibilité */
+  font-family: Arial, sans-serif; /* Police standard */
+  font-size: 16px;
+  margin-top: 25px;            /* Un peu d'espace avec le texte au-dessus */
+  
+  /* 5. DÉSACTIVATION DES EFFETS "LUMIÈRE" */
+  box-shadow: none;
+}
+
+/* Un effet de survol très simple et non intrusif (le fond se fonce légèrement) */
+.btn-blue:hover {
+  background-color: #5961d1;   /* Un violet légèrement plus sombre au survol */
+  color: white !important;     /* On garde l'écriture blanche */
+  transform: none;             /* Le bouton ne bouge pas */
+}
+
+/* --- RÉSEAUX SOCIAUX --- */
+
+.list-inline {
+  list-style: none;     /* Enlève les points de la liste */
+  padding: 0;
+  display: flex;         /* Met les icônes sur la même ligne */
+  justify-content: center; /* Centre le tout */
+  gap: 50px;            /* ALLONGÉ : Écarte les icônes de 50px */
+  margin-top: 30px;
+}
+
+.list-inline i {
+  font-size: 50px;      /* PLUS GROS : Taille XXL pour les icônes */
+  color: #6B72E1;       /* Le violet de ton bouton */
+  transition: transform 0.2s;
+}
+
+/* Optionnel : petit effet quand tu passes la souris */
+.list-inline i:hover {
+  transform: scale(1.2);
+  color: #5961d1;
+}
+
